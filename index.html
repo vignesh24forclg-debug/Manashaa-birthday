@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Manasha – A Little World of Her Own 💗</title>
+  <meta name="description" content="A little birthday magazine made just for Manasha.">
+  <meta name="theme-color" content="#ffd9e5">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%97%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Reusable flower graphic -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="flower" viewBox="0 0 100 100">
+      <g transform="translate(50 50)">
+        <g fill="#f7a8c2">
+          <ellipse rx="14" ry="26" cy="-26"/>
+          <ellipse rx="14" ry="26" cy="-26" transform="rotate(72)"/>
+          <ellipse rx="14" ry="26" cy="-26" transform="rotate(144)"/>
+          <ellipse rx="14" ry="26" cy="-26" transform="rotate(216)"/>
+          <ellipse rx="14" ry="26" cy="-26" transform="rotate(288)"/>
+        </g>
+        <g fill="#fbc9db" opacity=".85">
+          <ellipse rx="8" ry="16" cy="-24"/>
+          <ellipse rx="8" ry="16" cy="-24" transform="rotate(72)"/>
+          <ellipse rx="8" ry="16" cy="-24" transform="rotate(144)"/>
+          <ellipse rx="8" ry="16" cy="-24" transform="rotate(216)"/>
+          <ellipse rx="8" ry="16" cy="-24" transform="rotate(288)"/>
+        </g>
+        <circle r="10" fill="#ffd95e"/>
+        <circle r="4" fill="#f4b73c"/>
+      </g>
+    </symbol>
+    <symbol id="sparkle" viewBox="0 0 24 24">
+      <path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4 Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 24 22">
+      <path d="M12 21.2 C-5 9.5 4.2-2.6 12 4.8 C19.8-2.6 29 9.5 12 21.2Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+
+<!-- ============ 1. WELCOME ============ -->
+<main class="view view-welcome is-active" id="welcome">
+  <svg class="corner-flower cf-tl" aria-hidden="true"><use href="#flower"/></svg>
+  <svg class="corner-flower cf-br" aria-hidden="true"><use href="#flower"/></svg>
+  <svg class="corner-flower cf-tr small" aria-hidden="true"><use href="#flower"/></svg>
+  <svg class="corner-flower cf-bl small" aria-hidden="true"><use href="#flower"/></svg>
+
+  <div class="welcome-card">
+    <svg class="spark s1" aria-hidden="true"><use href="#sparkle"/></svg>
+    <svg class="spark s2" aria-hidden="true"><use href="#sparkle"/></svg>
+    <svg class="spark s3" aria-hidden="true"><use href="#sparkle"/></svg>
+    <h1 class="welcome-title">WELCOME<br><span class="name">MANASHA</span> 💗👀</h1>
+    <p class="welcome-sub">Someone made a little world just for you...</p>
+    <button class="btn btn-main" id="enterBtn" type="button">ABOUT YOU ✨</button>
+  </div>
+</main>
+
+<!-- ============ 2. MAGAZINE ============ -->
+<section class="view view-magazine" id="magazine" aria-label="Manasha's birthday magazine">
+  <header class="topbar">
+    <div class="brand">Manasha <span class="brand-sub">the birthday issue</span></div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="fsBtn" type="button" aria-label="Toggle full screen" title="Full screen">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="book-wrap">
+    <div class="book" id="book">
+
+      <!-- PAGE 1 -->
+      <article class="page is-current" data-page="1" aria-label="Page 1 of 3">
+        <div class="sheet layout-a">
+          <svg class="deco flower-a" aria-hidden="true"><use href="#flower"/></svg>
+          <svg class="deco flower-b" aria-hidden="true"><use href="#flower"/></svg>
+          <svg class="deco spark sp-1" aria-hidden="true"><use href="#sparkle"/></svg>
+          <svg class="deco spark sp-2" aria-hidden="true"><use href="#sparkle"/></svg>
+
+          <figure class="photo photo-tall tilt-left">
+            <span class="tape"></span>
+            <img src="images/manasha-1.jpg" alt="Manasha in a white kurta and green dupatta, standing under a big tree" width="900" height="1597" style="object-position:50% 34%">
+          </figure>
+
+          <div class="copy">
+            <p class="kicker">The Girl Named Manasha</p>
+            <h2>Not Everyone Is Ordinary...</h2>
+            <p class="lead">Some people don't need to be loud to be special. Manasha is one of those rare people.</p>
+            <p>She is calm, peaceful and naturally unique. She doesn't overreact to every little thing. There is something beautiful about the way she carries herself.</p>
+            <p>Her cuteness isn't something she tries to show. It's simply part of who she is.</p>
+            <p>She is a girl with a beautiful personality and a charm that is difficult to explain in words.</p>
+            <p class="folio">Page 1 of 3 <svg class="mini-heart" aria-hidden="true"><use href="#heart"/></svg></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PAGE 2 -->
+      <article class="page" data-page="2" aria-label="Page 2 of 3">
+        <div class="sheet layout-b">
+          <svg class="deco flower-a" aria-hidden="true"><use href="#flower"/></svg>
+          <svg class="deco flower-b" aria-hidden="true"><use href="#flower"/></svg>
+          <svg class="deco flower-c" aria-hidden="true"><use href="#flower"/></svg>
+          <svg class="deco spark sp-1" aria-hidden="true"><use href="#sparkle"/></svg>
+          <svg class="deco spark sp-2" aria-hidden="true"><use href="#sparkle"/></svg>
+
+          <figure class="photo photo-tall tilt-right floral-frame">
+            <span class="tape"></span>
+            <svg class="frame-flower ff1" aria-hidden="true"><use href="#flower"/></svg>
+            <svg class="frame-flower ff2" aria-hidden="true"><use href="#flower"/></svg>
+            <svg class="frame-flower ff3" aria-hidden="true"><use href="#flower"/></svg>
+            <img src="images/manasha-2.jpg" alt="Manasha in a pink kurta, smiling and glancing to the side" width="900" height="1599" style="object-position:50% 22%">
+          </figure>
+
+          <div class="copy">
+            <p class="kicker">A Rare Soul</p>
+            <h2>Honesty Is Her Beauty, Loyalty Is Her Strength.</h2>
+            <p class="lead">One of the most beautiful things about Manasha is her honesty and loyalty.</p>
+            <p>She doesn't trust everyone easily, and honestly, I think that's one of her greatest strengths.</p>
+            <p>She takes her own time to understand people. She doesn't give her trust away without a reason.</p>
+            <p>She may not express everything dramatically, but that doesn't make her feelings any less meaningful.</p>
+            <p class="pull">A cute, honest, loyal and genuinely unique soul. That's Manasha.</p>
+            <p class="folio">Page 2 of 3 <svg class="mini-heart" aria-hidden="true"><use href="#heart"/></svg></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PAGE 3 -->
+      <article class="page" data-page="3" aria-label="Page 3 of 3">
+        <div class="sheet layout-c">
+          <svg class="deco flower-a" aria-hidden="true"><use href="#flower"/></svg>
+          <svg class="deco flower-b" aria-hidden="true"><use href="#flower"/></svg>
+          <svg class="deco spark sp-1" aria-hidden="true"><use href="#sparkle"/></svg>
+          <svg class="deco spark sp-2" aria-hidden="true"><use href="#sparkle"/></svg>
+
+          <figure class="photo photo-cover">
+            <div class="cover-mast" aria-hidden="true">MANASHA</div>
+            <img src="images/manasha-3.jpg" alt="Manasha smiling and holding a glowing sparkler at night" width="900" height="904" style="object-position:50% 50%">
+            <figcaption class="cover-tag">The Birthday Issue ❤️</figcaption>
+          </figure>
+
+          <div class="copy">
+            <p class="kicker">A Little Like Sita Mahalakshmi ❤️</p>
+            <h2>Some Characters Feel Real...</h2>
+            <p class="lead">If I had to compare Manasha with a character, the first person who comes to my mind is Sita Mahalakshmi from Sita Ramam.</p>
+            <p>Not because they are exactly the same, but because there is something about her personality that reminds me of that character.</p>
+            <p>A beautiful simplicity, a quiet charm, and a personality that doesn't need to prove anything to anyone.</p>
+            <p>Some people are special because of what they are, not because of what they show.</p>
+            <p>And for me, Manasha is one of those people.</p>
+            <p class="pull">Never stop being the beautiful, unique person you are.</p>
+            <p class="folio">Page 3 of 3 <svg class="mini-heart" aria-hidden="true"><use href="#heart"/></svg></p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <nav class="controls" aria-label="Magazine navigation">
+    <button class="btn btn-soft" id="prevBtn" type="button" aria-label="Previous page">&#8592; Previous</button>
+    <div class="progress" id="progress" role="tablist" aria-label="Page progress">
+      <button type="button" class="dot is-on" data-go="0" role="tab" aria-label="Go to page 1"></button>
+      <button type="button" class="dot" data-go="1" role="tab" aria-label="Go to page 2"></button>
+      <button type="button" class="dot" data-go="2" role="tab" aria-label="Go to page 3"></button>
+    </div>
+    <button class="btn btn-main" id="nextBtn" type="button" aria-label="Next page">Next &#8594;</button>
+  </nav>
+</section>
+
+<!-- ============ 3. FINALE ============ -->
+<section class="view view-finale" id="finale" aria-label="Birthday surprise">
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="finale-card">
+    <div class="big-heart" aria-hidden="true">
+      <svg viewBox="0 0 24 22"><use href="#heart"/></svg>
+    </div>
+    <h2 class="finale-title">Happy Birthday, Manasha! 💗</h2>
+    <p class="finale-line">Stay the same beautiful soul you have always been. The world needs more people like you.</p>
+    <p class="finale-sign">With lots of love, from someone who is lucky to know you. ❤️</p>
+    <div class="finale-actions">
+      <button class="btn btn-main" id="againBtn" type="button">More confetti 🎉</button>
+      <button class="btn btn-soft" id="rereadBtn" type="button">Read the magazine again</button>
+    </div>
+  </div>
+</section>
+
+<noscript>
+  <p style="position:fixed;inset:auto 0 0 0;padding:12px;text-align:center;background:#fff1b8;color:#4a2336;font-family:sans-serif">Please turn on JavaScript to open Manasha's magazine 💗</p>
+</noscript>
+
+<script src="js/script.js"></script>
+</body>
+</html>
