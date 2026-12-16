@@ -422,5 +422,11 @@ body.immersive .book-wrap { padding-top: 12px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; }
   .hearts { display: none; }
-  }
-                                     
+}
+
+/* Hidden views must never catch taps (fixes "ABOUT YOU" not responding) */
+.view:not(.is-active),
+.view:not(.is-active) * {
+  pointer-events: none !important;
+            }
+                                                                                                                      
