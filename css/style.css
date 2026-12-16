@@ -428,5 +428,14 @@ body.immersive .book-wrap { padding-top: 12px; }
 .view:not(.is-active),
 .view:not(.is-active) * {
   pointer-events: none !important;
-            }
-                                                                                                                      
+}
+
+/* Birthday wish signature (finale) */
+.wish-card {
+  display: inline-block; margin: 0 0 26px; padding: 10px 22px;
+  background: linear-gradient(135deg, #fff3bf, #ffe4ec);
+  border: 2px dashed rgba(232, 98, 140, .45);
+  border-radius: 999px;
+}
+.wish-label { margin: 0; font-family: var(--script); font-size: clamp(20px, 4.4vw, 26px); letter-spacing: .02em; color: var(--rose-deep); }
+   
